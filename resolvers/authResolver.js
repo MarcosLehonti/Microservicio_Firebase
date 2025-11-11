@@ -31,7 +31,7 @@ export const resolvers = {
 
         // 2️⃣ Registrar usuario también en Spring Boot (GraphQL)
         const springGraphQLUrl =
-          process.env.SPRING_BOOT_GRAPHQL_URL || "http://localhost:8080/graphql";
+          process.env.SPRING_BOOT_GRAPHQL_URL || "https://backend-historialclinico-sofware2.onrender.com/graphql";
 
         // ✅ Mutación GraphQL correcta (sin variables)
         const graphqlQuery = {
